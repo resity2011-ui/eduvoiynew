@@ -17,7 +17,7 @@ for(const f of html){const s=fs.readFileSync(D+f,'utf8');
  if(/<img(?![^>]*\balt=)/.test(s))H('ALT-YOK',f);
  const dl=/^\/(tr|de)\//.exec(f)?.[1]||'en';if(!s.includes(`<html lang="${dl}"`)||!/name="description" content="[^"]{20,}/.test(s))H('META',f);
  for(const [,a,d] of s.matchAll(/<a href="([^"]*)"[^>]*data-dil="(\w+)"/g))if((/^\/(tr|de)\//.exec(a)?.[1]||'en')!==d)H('DIL-BAGLANTISI',f,d,a);
- const g=s.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ');if(/\b(undefined|NaN|null|\[object)\b/.test(g))H('BOZUK-METIN',f,g.match(/.{30}\b(undefined|NaN|null|\[object)\b.{20}/s)?.[0]);
+ const g=s.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ');if(/(?<![\w.])(undefined|NaN|null|\[object)\b/.test(g))H('BOZUK-METIN',f,g.match(/.{30}(?<![\w.])(undefined|NaN|null|\[object)\b.{20}/s)?.[0]);
  const t=dl+': '+s.match(/<title>(.*?)<\/title>/)?.[1];
  // İngilizce ve Almanca sayfada Türkçe kalıntı (dil adı ve kişi adı dışında)
  if(dl!=='tr'){const k=(g+[...s.matchAll(/(?:alt|title|placeholder|aria-label|content)="([^"]*)"/g)].map(m=>m[1]).join(' ')).replace(/Türkçe|Acemoğlu|YÖK/g,'').match(/.{0,25}(?:[ğşıİ]|\b(?:üniversite|ücret|lisans|için|kaynak|tahmini|değil|yıllık|okul)\w*\b).{0,25}/);if(k)H('TURKCE-KALINTI',f,k[0])}if(baslik.has(t))H('AYNI-BASLIK',f,baslik.get(t),t);baslik.set(t,f)}

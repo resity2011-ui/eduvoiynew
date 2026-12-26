@@ -1,0 +1,659 @@
+= Çin
+China
+China
+
+= Çin’de
+in China
+in China
+
+= Hindistan
+India
+Indien
+
+= Hindistan’da
+in India
+in Indien
+
+= Malezya
+Malaysia
+Malaysia
+
+= Malezya’da
+in Malaysia
+in Malaysia
+
+= Rusya
+Russia
+Russland
+
+= Rusya’da
+in Russia
+in Russland
+
+= Suudi Arabistan
+Saudi Arabia
+Saudi-Arabien
+
+= Suudi Arabistan’da
+in Saudi Arabia
+in Saudi-Arabien
+
+= Tayvan
+Taiwan
+Taiwan
+
+= Tayvan’da
+in Taiwan
+in Taiwan
+
+= Birleşik Arap Emirlikleri
+United Arab Emirates
+Vereinigte Arabische Emirate
+
+= Birleşik Arap Emirlikleri’nde
+in the United Arab Emirates
+in den Vereinigten Arabischen Emiraten
+
+= Endonezya
+Indonesia
+Indonesien
+
+= Endonezya’da
+in Indonesia
+in Indonesien
+
+= Pakistan
+Pakistan
+Pakistan
+
+= Pakistan’da
+in Pakistan
+in Pakistan
+
+= Türkiye
+Turkey
+Türkei
+
+= Türkiye’de
+in Turkey
+in der Türkei
+
+= Brezilya
+Brazil
+Brasilien
+
+= Brezilya’da
+in Brazil
+in Brasilien
+
+= Meksika
+Mexico
+Mexiko
+
+= Meksika’da
+in Mexico
+in Mexiko
+
+= Kazakistan
+Kazakhstan
+Kasachstan
+
+= Kazakistan’da
+in Kazakhstan
+in Kasachstan
+
+= Güney Afrika
+South Africa
+Südafrika
+
+= Güney Afrika’da
+in South Africa
+in Südafrika
+
+= İran
+Iran
+Iran
+
+= İran’da
+in Iran
+im Iran
+
+= Şili
+Chile
+Chile
+
+= Şili’de
+in Chile
+in Chile
+
+= Tayland
+Thailand
+Thailand
+
+= Tayland’da
+in Thailand
+in Thailand
+
+= Ürdün
+Jordan
+Jordanien
+
+= Ürdün’de
+in Jordan
+in Jordanien
+
+= Azerbaycan
+Azerbaijan
+Aserbaidschan
+
+= Azerbaycan’da
+in Azerbaijan
+in Aserbaidschan
+
+= Arjantin
+Argentina
+Argentinien
+
+= Arjantin’de
+in Argentina
+in Argentinien
+
+= İsrail
+Israel
+Israel
+
+= İsrail’de
+in Israel
+in Israel
+
+= Lübnan
+Lebanon
+Libanon
+
+= Lübnan’da
+in Lebanon
+im Libanon
+
+= Mısır
+Egypt
+Ägypten
+
+= Mısır’da
+in Egypt
+in Ägypten
+
+= Kolombiya
+Colombia
+Kolumbien
+
+= Kolombiya’da
+in Colombia
+in Kolumbien
+
+= Yunanistan
+Greece
+Griechenland
+
+= Yunanistan’da
+in Greece
+in Griechenland
+
+= Umman
+Oman
+Oman
+
+= Umman’da
+in Oman
+im Oman
+
+= Filipinler
+Philippines
+Philippinen
+
+= Filipinler’de
+in the Philippines
+auf den Philippinen
+
+= Litvanya
+Lithuania
+Litauen
+
+= Litvanya’da
+in Lithuania
+in Litauen
+
+= Vietnam
+Vietnam
+Vietnam
+
+= Vietnam’da
+in Vietnam
+in Vietnam
+
+= Makao
+Macao
+Macau
+
+= Makao’da
+in Macao
+in Macau
+
+= Estonya
+Estonia
+Estland
+
+= Estonya’da
+in Estonia
+in Estland
+
+= Kıbrıs
+Cyprus
+Zypern
+
+= Kıbrıs’ta
+in Cyprus
+auf Zypern
+
+= Bangladeş
+Bangladesh
+Bangladesch
+
+= Bangladeş’te
+in Bangladesh
+in Bangladesch
+
+= Kuveyt
+Kuwait
+Kuwait
+
+= Kuveyt’te
+in Kuwait
+in Kuwait
+
+= Uruguay
+Uruguay
+Uruguay
+
+= Uruguay’da
+in Uruguay
+in Uruguay
+
+= Bahreyn
+Bahrain
+Bahrain
+
+= Bahreyn’de
+in Bahrain
+in Bahrain
+
+= Ekvador
+Ecuador
+Ecuador
+
+= Ekvador’da
+in Ecuador
+in Ecuador
+
+= Ukrayna
+Ukraine
+Ukraine
+
+= Ukrayna’da
+in Ukraine
+in der Ukraine
+
+= Katar
+Qatar
+Katar
+
+= Katar’da
+in Qatar
+in Katar
+
+= Brunei
+Brunei
+Brunei
+
+= Brunei’de
+in Brunei
+in Brunei
+
+= Peru
+Peru
+Peru
+
+= Peru’da
+in Peru
+in Peru
+
+= Özbekistan
+Uzbekistan
+Usbekistan
+
+= Özbekistan’da
+in Uzbekistan
+in Usbekistan
+
+= Slovenya
+Slovenia
+Slowenien
+
+= Slovenya’da
+in Slovenia
+in Slowenien
+
+= Belarus
+Belarus
+Belarus
+
+= Belarus’ta
+in Belarus
+in Belarus
+
+= Slovakya
+Slovakia
+Slowakei
+
+= Slovakya’da
+in Slovakia
+in der Slowakei
+
+= Letonya
+Latvia
+Lettland
+
+= Letonya’da
+in Latvia
+in Lettland
+
+= Kırgızistan
+Kyrgyzstan
+Kirgisistan
+
+= Kırgızistan’da
+in Kyrgyzstan
+in Kirgisistan
+
+= Romanya
+Romania
+Rumänien
+
+= Romanya’da
+in Romania
+in Rumänien
+
+= Lüksemburg
+Luxembourg
+Luxemburg
+
+= Lüksemburg’da
+in Luxembourg
+in Luxemburg
+
+= Kosta Rika
+Costa Rica
+Costa Rica
+
+= Kosta Rika’da
+in Costa Rica
+in Costa Rica
+
+= İzlanda
+Iceland
+Island
+
+= İzlanda’da
+in Iceland
+in Island
+
+= Tunus
+Tunisia
+Tunesien
+
+= Tunus’ta
+in Tunisia
+in Tunesien
+
+= Malta
+Malta
+Malta
+
+= Malta’da
+in Malta
+auf Malta
+
+= Hırvatistan
+Croatia
+Kroatien
+
+= Hırvatistan’da
+in Croatia
+in Kroatien
+
+= Bulgaristan
+Bulgaria
+Bulgarien
+
+= Bulgaristan’da
+in Bulgaria
+in Bulgarien
+
+= Venezuela
+Venezuela
+Venezuela
+
+= Venezuela’da
+in Venezuela
+in Venezuela
+
+= Irak
+Iraq
+Irak
+
+= Irak’ta
+in Iraq
+im Irak
+
+= Sırbistan
+Serbia
+Serbien
+
+= Sırbistan’da
+in Serbia
+in Serbien
+
+= Küba
+Cuba
+Kuba
+
+= Küba’da
+in Cuba
+in Kuba
+
+= Gana
+Ghana
+Ghana
+
+= Gana’da
+in Ghana
+in Ghana
+
+= Filistin
+Palestine
+Palästina
+
+= Filistin’de
+in Palestine
+in Palästina
+
+= Etiyopya
+Ethiopia
+Äthiopien
+
+= Etiyopya’da
+in Ethiopia
+in Äthiopien
+
+= Çince, bazı bölümlerde İngilizce
+Chinese, English in some programmes
+Chinesisch, in einigen Studiengängen Englisch
+
+= İngilizce, yerel diller
+English and local languages
+Englisch und lokale Sprachen
+
+= Malayca, İngilizce
+Malay and English
+Malaiisch und Englisch
+
+= Rusça, bazı bölümlerde İngilizce
+Russian, English in some programmes
+Russisch, in einigen Studiengängen Englisch
+
+= Arapça, bazı bölümlerde İngilizce
+Arabic, English in some programmes
+Arabisch, in einigen Studiengängen Englisch
+
+= İngilizce, Arapça
+English and Arabic
+Englisch und Arabisch
+
+= Endonezce, bazı bölümlerde İngilizce
+Indonesian, English in some programmes
+Indonesisch, in einigen Studiengängen Englisch
+
+= İngilizce, Urduca
+English and Urdu
+Englisch und Urdu
+
+= Türkçe, bazı bölümlerde İngilizce
+Turkish, English in some programmes
+Türkisch, in einigen Studiengängen Englisch
+
+= Portekizce
+Portuguese
+Portugiesisch
+
+= İspanyolca
+Spanish
+Spanisch
+
+= Kazakça, Rusça, bazı bölümlerde İngilizce
+Kazakh and Russian, English in some programmes
+Kasachisch und Russisch, in einigen Studiengängen Englisch
+
+= Farsça, bazı bölümlerde İngilizce
+Persian, English in some programmes
+Persisch, in einigen Studiengängen Englisch
+
+= Tayca, bazı bölümlerde İngilizce
+Thai, English in some programmes
+Thai, in einigen Studiengängen Englisch
+
+= Azerice, bazı bölümlerde İngilizce
+Azerbaijani, English in some programmes
+Aserbaidschanisch, in einigen Studiengängen Englisch
+
+= İbranice, bazı bölümlerde İngilizce
+Hebrew, English in some programmes
+Hebräisch, in einigen Studiengängen Englisch
+
+= Arapça, Fransızca, İngilizce
+Arabic, French and English
+Arabisch, Französisch und Englisch
+
+= Yunanca, bazı bölümlerde İngilizce
+Greek, English in some programmes
+Griechisch, in einigen Studiengängen Englisch
+
+= İngilizce, Filipince
+English and Filipino
+Englisch und Filipino
+
+= Litvanca, bazı bölümlerde İngilizce
+Lithuanian, English in some programmes
+Litauisch, in einigen Studiengängen Englisch
+
+= Vietnamca, bazı bölümlerde İngilizce
+Vietnamese, English in some programmes
+Vietnamesisch, in einigen Studiengängen Englisch
+
+= Çince, Portekizce, İngilizce
+Chinese, Portuguese and English
+Chinesisch, Portugiesisch und Englisch
+
+= Estonca, bazı bölümlerde İngilizce
+Estonian, English in some programmes
+Estnisch, in einigen Studiengängen Englisch
+
+= Bengalce, İngilizce
+Bengali and English
+Bengalisch und Englisch
+
+= Arapça, İngilizce
+Arabic and English
+Arabisch und Englisch
+
+= Ukraynaca, bazı bölümlerde İngilizce
+Ukrainian, English in some programmes
+Ukrainisch, in einigen Studiengängen Englisch
+
+= Özbekçe, bazı bölümlerde İngilizce
+Uzbek, English in some programmes
+Usbekisch, in einigen Studiengängen Englisch
+
+= Slovence, bazı bölümlerde İngilizce
+Slovenian, English in some programmes
+Slowenisch, in einigen Studiengängen Englisch
+
+= Belarusça, Rusça
+Belarusian and Russian
+Belarussisch und Russisch
+
+= Slovakça, bazı bölümlerde İngilizce
+Slovak, English in some programmes
+Slowakisch, in einigen Studiengängen Englisch
+
+= Letonca, bazı bölümlerde İngilizce
+Latvian, English in some programmes
+Lettisch, in einigen Studiengängen Englisch
+
+= Kırgızca, Rusça, bazı bölümlerde İngilizce
+Kyrgyz and Russian, English in some programmes
+Kirgisisch und Russisch, in einigen Studiengängen Englisch
+
+= Rumence, bazı bölümlerde İngilizce
+Romanian, English in some programmes
+Rumänisch, in einigen Studiengängen Englisch
+
+= Fransızca, Almanca, Lüksemburgca, İngilizce
+French, German, Luxembourgish and English
+Französisch, Deutsch, Luxemburgisch und Englisch
+
+= İzlandaca, bazı bölümlerde İngilizce
+Icelandic, English in some programmes
+Isländisch, in einigen Studiengängen Englisch
+
+= Arapça, Fransızca
+Arabic and French
+Arabisch und Französisch
+
+= İngilizce, Maltaca
+English and Maltese
+Englisch und Maltesisch
+
+= Hırvatça, bazı bölümlerde İngilizce
+Croatian, English in some programmes
+Kroatisch, in einigen Studiengängen Englisch
+
+= Bulgarca, bazı bölümlerde İngilizce
+Bulgarian, English in some programmes
+Bulgarisch, in einigen Studiengängen Englisch
+
+= Sırpça, bazı bölümlerde İngilizce
+Serbian, English in some programmes
+Serbisch, in einigen Studiengängen Englisch
+
+= İngilizce, Amharca
+English and Amharic
+Englisch und Amharisch
